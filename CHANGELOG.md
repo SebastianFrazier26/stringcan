@@ -2,6 +2,10 @@
 
 Dated entries, newest first. User-visible and rule changes only.
 
+## 2026-12-23
+
+- Dependency security fix: serde_json 1.0.154 -> 1.0.157 (RUSTSEC-2026-0649, -0650, -0659), and the yanked serde/serde_core/serde_derive 1.0.229 -> 1.0.230 and pin-project-lite 0.2.18 -> 0.2.19. Lockfile only; no behaviour change. `cargo audit` is clean again.
+
 ## 2026-11-24
 
 - Owner decided the donations recipient: donations go to the owner personally through GitHub Sponsors, not a fiscal host (design 20.9). `.github/FUNDING.yml` adds the Sponsor button. Donations never touch a tenant ledger or a subscriber's charge.
